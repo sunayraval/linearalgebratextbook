@@ -1,0 +1,2 @@
+# linearalgebratextbook
+entire textbook indexed
